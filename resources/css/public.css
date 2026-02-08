@@ -1,0 +1,360 @@
+/* ======================================================
+   PUBLIC THEME — RESTU GURU PROMOSINDO (FINAL BRAND)
+   Brand colors:
+   - Red   : #eb1f27
+   - Yellow: #fbed1c
+   - Blue  : #2caae1
+   ====================================================== */
+
+:root {
+    --rg-red: #eb1f27;
+    --rg-yellow: #fbed1c;
+    --rg-blue: #2caae1;
+
+    --rg-bg: #ffffff;
+    --rg-bg-soft: #f6f7fb;
+
+    --rg-text: #0f172a;
+    --rg-muted: #64748b;
+
+    --rg-border: #e5e7eb;
+
+    /* brand shadows */
+    --rg-shadow-red: rgba(235, 31, 39, 0.28);
+    --rg-shadow-blue: rgba(44, 170, 225, 0.25);
+    --rg-shadow-yellow: rgba(251, 237, 28, 0.22);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family:
+        "Comfortaa",
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        sans-serif;
+    color: var(--rg-text);
+    background: var(--rg-bg);
+}
+
+.font-hero {
+    font-family: "Salsa", cursive;
+}
+.text-muted {
+    color: var(--rg-muted);
+}
+
+/* ======================================================
+   GLOBAL LINKS + SELECTION
+   ====================================================== */
+a {
+    text-decoration: none;
+}
+::selection {
+    background: rgba(44, 170, 225, 0.22);
+}
+
+/* "Link" class used in pages */
+.link {
+    color: var(--rg-blue);
+    text-decoration: none;
+    transition:
+        opacity 0.2s ease,
+        transform 0.2s ease;
+}
+.link:hover {
+    opacity: 0.85;
+    transform: translateY(-1px);
+}
+
+/* ======================================================
+   BUTTONS (Brand Final)
+   - Primary: RED (lebih “brand”)
+   - Outline: neutral + hover soft
+   ====================================================== */
+.btn-primary {
+    background: var(--rg-red);
+    color: #ffffff;
+    border-radius: 1rem;
+    padding: 0.78rem 1.55rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        opacity 0.2s ease,
+        background 0.2s ease;
+}
+.btn-primary:hover {
+    opacity: 0.96;
+    transform: translateY(-1px);
+    box-shadow: 0 14px 28px var(--rg-shadow-red);
+}
+
+.btn-outline {
+    border: 1px solid var(--rg-border);
+    background: #ffffff;
+    color: var(--rg-text);
+    border-radius: 1rem;
+    padding: 0.78rem 1.55rem;
+    font-weight: 700;
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+.btn-outline:hover {
+    background: var(--rg-bg-soft);
+    transform: translateY(-1px);
+    box-shadow: 0 10px 20px rgba(15, 23, 42, 0.08);
+    border-color: rgba(44, 170, 225, 0.35);
+}
+
+/* Optional button style (if later needed) */
+.btn-blue {
+    background: var(--rg-blue);
+    color: #fff;
+    border-radius: 1rem;
+    padding: 0.78rem 1.55rem;
+    font-weight: 700;
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        opacity 0.2s ease;
+}
+.btn-blue:hover {
+    opacity: 0.96;
+    transform: translateY(-1px);
+    box-shadow: 0 14px 28px var(--rg-shadow-blue);
+}
+
+/* ======================================================
+   CARDS + ACCENTS (Brand Final)
+   ====================================================== */
+.card {
+    background: #ffffff;
+    border: 1px solid var(--rg-border);
+    border-radius: 1.5rem;
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 22px 44px rgba(15, 23, 42, 0.1);
+    border-color: rgba(44, 170, 225, 0.25);
+}
+
+/* Accent borders (used in your pages) */
+.border-accent-blue {
+    border-left: 4px solid var(--rg-blue);
+}
+.border-accent-red {
+    border-left: 4px solid var(--rg-red);
+}
+.border-accent-yellow {
+    border-left: 4px solid var(--rg-yellow);
+}
+
+/* Small brand chips (optional helper) */
+.badge-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.32rem 0.75rem;
+    border-radius: 9999px;
+    border: 1px solid rgba(229, 231, 235, 0.9);
+    background: rgba(255, 255, 255, 0.75);
+}
+
+/* ======================================================
+   SECTIONS
+   ====================================================== */
+.section {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+}
+.section-soft {
+    background: var(--rg-bg-soft);
+}
+
+/* Section title underline (auto looks more “brand”) */
+.section-title {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 0.35rem;
+}
+.section-title:after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 4px;
+    width: 66%;
+    border-radius: 9999px;
+    background: linear-gradient(
+        90deg,
+        var(--rg-red),
+        var(--rg-yellow),
+        var(--rg-blue)
+    );
+    opacity: 0.9;
+}
+
+/* ======================================================
+   HERO POLISH (Brand Final – lebih berasa, tetap halus)
+   ====================================================== */
+.hero-wrap {
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            820px 360px at 18% 18%,
+            rgba(44, 170, 225, 0.18),
+            transparent 62%
+        ),
+        radial-gradient(
+            760px 340px at 86% 16%,
+            rgba(235, 31, 39, 0.16),
+            transparent 62%
+        ),
+        radial-gradient(
+            820px 380px at 72% 88%,
+            rgba(251, 237, 28, 0.14),
+            transparent 64%
+        ),
+        linear-gradient(180deg, #ffffff 0%, #ffffff 52%, #f6f7fb 100%);
+}
+
+.hero-blob {
+    position: absolute;
+    border-radius: 9999px;
+    filter: blur(16px);
+    opacity: 0.55;
+    pointer-events: none;
+}
+.hero-blob.blob-blue {
+    width: 340px;
+    height: 340px;
+    background: rgba(44, 170, 225, 0.36);
+    top: -130px;
+    left: -130px;
+}
+.hero-blob.blob-red {
+    width: 280px;
+    height: 280px;
+    background: rgba(235, 31, 39, 0.32);
+    top: -120px;
+    right: -130px;
+}
+.hero-blob.blob-yellow {
+    width: 380px;
+    height: 380px;
+    background: rgba(251, 237, 28, 0.26);
+    bottom: -190px;
+    right: 10%;
+}
+
+.hero-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(to right, rgba(15, 23, 42, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 23, 42, 0.045) 1px, transparent 1px);
+    background-size: 36px 36px;
+    mask-image: radial-gradient(
+        520px 260px at 35% 28%,
+        #000 55%,
+        transparent 100%
+    );
+    opacity: 0.34;
+    pointer-events: none;
+}
+
+.hero-panel {
+    border-radius: 2rem;
+    background: rgba(255, 255, 255, 0.78);
+    border: 1px solid rgba(229, 231, 235, 0.92);
+    box-shadow: 0 26px 62px rgba(15, 23, 42, 0.12);
+    backdrop-filter: blur(10px);
+}
+
+/* ======================================================
+   ANIMATIONS (Halus)
+   ====================================================== */
+.reveal {
+    opacity: 0;
+    transform: translateY(12px);
+    transition:
+        opacity 0.6s ease,
+        transform 0.6s ease;
+}
+.reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+.delay-100 {
+    transition-delay: 0.1s;
+}
+.delay-200 {
+    transition-delay: 0.2s;
+}
+.delay-300 {
+    transition-delay: 0.3s;
+}
+
+.hover-lift {
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+.hover-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.1);
+}
+
+/* ======================================================
+   WHATSAPP FLOAT
+   ====================================================== */
+.wa-float {
+    position: fixed;
+    right: 1.25rem;
+    bottom: 1.25rem;
+    z-index: 40;
+    background: #25d366;
+    color: #ffffff;
+    border-radius: 9999px;
+    padding: 0.75rem 1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    box-shadow: 0 10px 25px rgba(37, 211, 102, 0.35);
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+.wa-float:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 32px rgba(37, 211, 102, 0.45);
+}
+
+/* ======================================================
+   MAP (Leaflet)
+   ====================================================== */
+.map-leaflet {
+    height: 420px;
+    width: 100%;
+}
+.leaflet-container {
+    font-family:
+        "Comfortaa",
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        sans-serif;
+}
